@@ -1,11 +1,4 @@
-permalink: /
-title: "About Me"
-author_profile: true
-redirect_from:
 
-/about/
-
-/about.html
 
 Hi there! I am Iftikhar Jaman Ifti, a Computer Science graduate and Data/Business Intelligence professional based in Dhaka, Bangladesh.
 
